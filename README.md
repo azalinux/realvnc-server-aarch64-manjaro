@@ -1,3 +1,5 @@
+![Archived](https://img.shields.io/badge/status-archived-red?style=for-the-badge)
+
 # realvnc-server-aarch64-manjaro
 
 RealVNC Server for Raspberry Pi4 64bit Manjaro AARCH64
